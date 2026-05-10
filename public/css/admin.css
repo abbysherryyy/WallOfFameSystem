@@ -1,0 +1,422 @@
+/* STICKY FOOTER FIX */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.page-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.footer {
+    background-color: #BC1823;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+
+/* ========== ADMIN DASHBOARD ========== */
+.admin-content {
+    padding:100px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.welcome-card {
+    background-color: #ffffff;
+    border-left: 6px solid #c0392b;
+    border-radius: 12px;
+    padding: 30px 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    color: #333;
+}
+
+.welcome-card h2 {
+    color: #c0392b;
+    margin-bottom: 10px;
+}
+
+.welcome-card .intro {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.welcome-card ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 15px 0;
+}
+
+.welcome-card li::before {
+    content: "✔";
+    color: #c0392b;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/* ========== ACHIEVEMENTS PAGE ========== */
+.admin-achievements {
+    margin: 40px auto;
+    max-width: 1300px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.admin-achievements h2 {
+    color: #bc1823;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Search Form */
+.search-form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.search-form input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.search-form button,
+.reset-button {
+    padding: 10px 15px;
+    background-color: #bc1823;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.search-form button:hover,
+.reset-button:hover {
+    background-color: #a4151e;
+}
+
+.reset-button {
+    background-color: #6c757d;
+    text-decoration: none;
+}
+
+/* Table */
+.achievement-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.achievement-table th,
+.achievement-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95rem;
+}
+
+.achievement-table th {
+    background-color: #bc1823;
+    color: white;
+    font-weight: 600;
+}
+
+.achievement-table img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.btn-approve,
+.btn-reject,
+.btn-edit,
+.btn-delete {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-approve { background-color: #28a745; }
+.btn-reject { background-color: #dc3545; }
+.btn-edit { background-color: #ffc107; color: #000; }
+.btn-delete { background-color: #6c757d; }
+
+.btn-approve:hover { background-color: #218838; }
+.btn-reject:hover { background-color: #c82333; }
+.btn-edit:hover { background-color: #e0a800; color: #000; }
+.btn-delete:hover { background-color: #5a6268; }
+
+/* ========== UPCOMING COMPETITIONS PAGE ========== */
+.admin-upcoming {
+    margin: 40px auto;
+    max-width: 800px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.admin-upcoming h2 {
+    color: #bc1823;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Add Form */
+.add-form {
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.add-form input[type="text"],
+.add-form input[type="date"],
+.add-form textarea {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+    resize: vertical;
+}
+
+.add-form button {
+    align-self: flex-start;
+    background-color: #bc1823;
+    color: white;
+    font-weight: bold;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-form button:hover {
+    background-color: #a4151e;
+}
+
+/* Competition Table */
+.competition-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.competition-table th,
+.competition-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95rem;
+}
+
+.competition-table th {
+    background-color: #bc1823;
+    color: white;
+    font-weight: 600;
+}
+
+/* Action Button */
+.btn-delete {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-delete:hover {
+    background-color: #c0392b;
+}
+
+/* ========== EDIT ACHIEVEMENT PAGE ========== */
+.edit-achievement {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.edit-achievement h2 {
+    text-align: center;
+    color: #bc1823;
+    margin-bottom: 25px;
+}
+
+.edit-achievement form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.edit-achievement label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.edit-achievement input,
+.edit-achievement select {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.edit-achievement button {
+    background-color: #bc1823;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.edit-achievement button:hover {
+    background-color: #a4151e;
+}
+
+/* ========== NAVBAR ========== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.admin-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2c3e50;
+    padding: 0.75rem 1.5rem;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+
+.nav-left a {
+    color: #fff;
+    margin-right: 1.2rem;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-left .logo {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.nav-left a:hover,
+.dropdown-content a:hover {
+    color: #f1c40f;
+}
+
+.nav-left {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Dropdown styles */
+.nav-right {
+    position: relative;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.dropbtn {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.arrow {
+    margin-left: 5px;
+    font-size: 0.75rem;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #fff;
+    min-width: 120px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: #2c3e50;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
